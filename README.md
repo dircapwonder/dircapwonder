@@ -40,7 +40,9 @@ I build small Python projects that automate things, talk to APIs, and process da
 
 ## Reach Me
 - LinkedIn: 
-https://www.linkedin.com/in/dircapwonder/
+[Ali Ergün](https://www.linkedin.com/in/dircapwonder/)
 - Email: 
 ergunali16@gmail.com
+- PSN:
+  [dircapwonder](https://profile.playstation.com/dircapwonder) - [Trophy List](https://psnprofiles.com/dircapwonder)
 
